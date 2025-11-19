@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2432 79" width="2432px" height="79px" preserveAspectRatio="xMidYMid slice">
+    <defs>
+        <style>
+        .cls-1 {
+            fill: #b80d13;
+        }
+
+        </style>
+    </defs>
+    <title>rim</title>
+    <g id="Layer_2" data-name="Layer 2">
+        <g id="scene">
+            <polygon id="rim" class="cls-1" points="0 79.2 2432 79.2 2432 47.06 2275.7 24.56 1818.03 49.12 1599.24 40.19 978.59 53.58 677.19 4.46 331.15 24.56 232.92 0 0 47.06 0 79.2" />
+        </g>
+    </g>
+</svg>
